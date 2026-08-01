@@ -1,0 +1,12 @@
+# Arduino build artifacts
+build/
+*.hex
+*.elf
+*.bin
+
+# Arduino IDE
+.vscode/
+*.tmp
+
+# macOS
+.DS_Store
